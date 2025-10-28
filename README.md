@@ -1,2 +1,2 @@
-\# Mule Account Detection System
+# Mule Account Detection System
 
